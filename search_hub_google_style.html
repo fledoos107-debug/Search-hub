@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search Hub</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: flex; flex-direction: column;
+    font: 15px Arial, sans-serif; color: #202124; background: #fff;
+  }
+  header { display:flex; justify-content:flex-end; gap:20px; padding:18px 24px; color:#5f6368; }
+  main { flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:24px; }
+  .logo { font-size: clamp(52px, 10vw, 86px); font-weight:600; letter-spacing:-5px; margin-bottom:28px; }
+  .logo span:nth-child(1), .logo span:nth-child(4) { color:#4285f4; }
+  .logo span:nth-child(2), .logo span:nth-child(6) { color:#ea4335; }
+  .logo span:nth-child(3) { color:#fbbc05; }
+  .logo span:nth-child(5) { color:#34a853; }
+  form { width:min(584px, 100%); }
+  .search { display:flex; align-items:center; gap:12px; border:1px solid #dfe1e5; border-radius:28px; padding:0 18px; height:52px; box-shadow:0 1px 6px #20212420; }
+  .search:focus-within { box-shadow:0 2px 8px #20212435; }
+  .search svg { width:20px; height:20px; fill:#9aa0a6; flex:none; }
+  input { border:0; outline:0; flex:1; min-width:0; font-size:16px; color:#202124; }
+  .actions { display:flex; justify-content:center; gap:12px; margin-top:28px; }
+  button { border:1px solid #f8f9fa; background:#f8f9fa; color:#3c4043; border-radius:4px; padding:10px 17px; cursor:pointer; font-size:14px; }
+  button:hover { border-color:#dadce0; box-shadow:0 1px 1px #0001; }
+  .hint { margin-top:28px; color:#70757a; font-size:13px; text-align:center; }
+  footer { background:#f2f2f2; color:#70757a; padding:16px 24px; font-size:13px; }
+</style>
+</head>
+<body>
+<header><span>Search Hub</span><span>Simple search</span></header>
+<main>
+  <div class="logo" aria-label="Search Hub">
+    <span>S</span><span>e</span><span>a</span><span>r</span><span>c</span><span>h</span>
+  </div>
+  <form action="https://www.google.com/search" method="get">
+    <div class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27A6.5 6.5 0 1 0 14 15.5l.27.28v.79L20 22l2-2-6.5-6zm-5 0A4.5 4.5 0 1 1 10.5 5a4.5 4.5 0 0 1 0 9z"/></svg>
+      <input name="q" type="search" placeholder="Search the web" aria-label="Search the web" autofocus>
+    </div>
+    <div class="actions">
+      <button type="submit">Google Search</button>
+      <button type="button" onclick="document.querySelector('input').focus()">I'm Feeling Curious</button>
+    </div>
+  </form>
+  <p class="hint">A clean, Google-inspired search page. Search access depends on your network's rules.</p>
+</main>
+<footer>Search Hub · A simple search homepage</footer>
+</body>
+</html>
